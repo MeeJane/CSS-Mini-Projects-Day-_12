@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Mini Projects Day-12</title>
+    <link rel="stylesheet" href="CSS/css_mini_d-12.css">
+
+</head>
+
+<body>
+    <div class="header" style="background-color: aqua;color: burlywood;text-align: center;">
+        <h1>Cleanova Services</h1>
+        <h4>Spotless Homes, Stress-Free Living</h4>
+    </div>
+
+    <!-- Task-1 -->
+    <h4>Mini Project 1 : Progress Bar Animation</h4>
+    <div class="pro-1">
+        <div class="card">
+            <h2>Cleanova Services</h2>
+            <div class="subtitle">Service Cleaning Progress</div>
+
+            <div class="service">
+                <div class="service-name">Kitchen Cleaning</div>
+                <div class="progress-container">
+                    <div class="progress-bar kitchen"></div>
+                </div>
+            </div>
+
+            <div class="service">
+                <div class="service-name">Bathroom Cleaning</div>
+                <div class="progress-container">
+                    <div class="progress-bar bathroom"></div>
+                </div>
+            </div>
+
+            <div class="service">
+                <div class="service-name">Sofa & Carpet Cleaning</div>
+                <div class="progress-container">
+                    <div class="progress-bar sofa"></div>
+                </div>
+            </div>
+
+            <div class="service">
+                <div class="service-name">Pest Control</div>
+                <div class="progress-container">
+                    <div class="progress-bar pest"></div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+    <!-- Task-2 -->
+    <h4>Mini Project 2 : Responsive Landing Page </h4>
+    <div class="pro-2">
+
+        <header class="pro-2-header">
+            <h1 class="pro-2-logo">Cleanova</h1>
+            <nav class="pro-2-nav">
+                <a href="#">Home</a>
+                <a href="#services">Services</a>
+                <a href="#pro-2-modal">Contact</a>
+            </nav>
+        </header>
+
+        <section class="pro-2-hero">
+            <div class="pro-2-hero-text">
+                <h2>Fresh Spaces, Healthier Living</h2>
+                <p>Cleanova delivers professional home and office cleaning using eco-friendly methods.</p>
+                <a href="#services" class="pro-2-btn">Explore Services</a>
+            </div>
+            <div class="pro-2-hero-img">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952" alt="Cleaning Service">
+            </div>
+        </section>
+
+        <section class="pro-2-services" id="services">
+            <h3>Our Services</h3>
+            <div class="pro-2-service-grid">
+                <div class="pro-2-card">
+                    <h4>Home Cleaning</h4>
+                    <p>Deep and regular home cleaning solutions.</p>
+                    <span class="pro-2-info">More info</span>
+                    <div class="pro-2-tooltip">Eco‑friendly products</div>
+                </div>
+                <div class="pro-2-card">
+                    <h4>Office Cleaning</h4>
+                    <p>Professional workspace maintenance.</p>
+                    <span class="pro-2-info">More info</span>
+                    <div class="pro-2-tooltip">Flexible schedules</div>
+                </div>
+                <div class="pro-2-card">
+                    <h4>Bathroom Cleaning</h4>
+                    <p>Sanitized and germ‑free bathrooms.</p>
+                    <span class="pro-2-info">More info</span>
+                    <div class="pro-2-tooltip">Safe & hygienic</div>
+                </div>
+            </div>
+        </section>
+
+
+        <div class="pro-2-modal" id="pro-2-modal">
+            <div class="pro-2-modal-box">
+                <h3>Contact Cleanova</h3>
+                <p>Email: support@cleanova.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <a href="#" class="pro-2-close">Close</a>
+            </div>
+        </div>
+
+        <footer class="pro-2-footer">
+            <p>© 2025 Cleanova Services. All Rights Reserved.</p>
+        </footer>
+
+
+
+    </div>
+
+    <!-- Task-3 -->
+    <h4>Mini Project 3 : Button Hover Effects </h4>
+    <div class="pro-3">
+        <div class="pro-3-btn-wrapper">
+            <a href="#" class="pro-3-btn pro-3-primary">Primary Button</a>
+            <a href="#" class="pro-3-btn pro-3-secondary">Secondary Button</a>
+            <a href="#" class="pro-3-btn pro-3-danger">Danger Button</a>
+            <a href="#" class="pro-3-btn pro-3-warning">Warning Button</a>
+        </div>
+
+    </div>
+
+    <!-- Task-4 -->
+    <h4>Mini Project 4 : Animated Skill Bars</h4>
+    <div class="pro-4">
+        <section class="pro-4-skills" id="skills">
+            <h2 class="pro-4-title">My Skills</h2>
+
+
+            <div class="pro-4-skill">
+                <span class="pro-4-label">HTML</span>
+                <div class="pro-4-bar">
+                    <div class="pro-4-progress pro-4-html"></div>
+                </div>
+            </div>
+
+
+            <div class="pro-4-skill">
+                <span class="pro-4-label">CSS</span>
+                <div class="pro-4-bar">
+                    <div class="pro-4-progress pro-4-css"></div>
+                </div>
+            </div>
+
+
+            <div class="pro-4-skill">
+                <span class="pro-4-label">JavaScript</span>
+                <div class="pro-4-bar">
+                    <div class="pro-4-progress pro-4-js"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <script>
+            const skillSection = document.querySelector('.pro-4-skills');
+
+
+            window.addEventListener('scroll', () => {
+                const sectionTop = skillSection.getBoundingClientRect().top;
+                const screenHeight = window.innerHeight;
+
+
+                if (sectionTop < screenHeight - 100) {
+                    skillSection.classList.add('pro-4-animate');
+                }
+            });
+        </script>
+
+    </div>
+
+    <!-- Task-5 -->
+    <h4>Mini Project 5 : Flip Card Animation </h4>
+    <div class="pro-5">
+        <h2 class="pro-5-title" style="text-align: left;">Our Services</h2>
+        <section class="pro-5-cards">
+
+
+
+            <div class="pro-5-card-wrapper">
+                <div class="pro-5-card">
+                    <div class="pro-5-card-inner">
+                        <div class="pro-5-card-front">
+                            <h3>Home Cleaning</h3>
+                        </div>
+                        <div class="pro-5-card-back">
+                            <p>Deep and regular home cleaning with eco-friendly products.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="pro-5-card">
+                    <div class="pro-5-card-inner">
+                        <div class="pro-5-card-front">
+                            <h3>Office Cleaning</h3>
+                        </div>
+                        <div class="pro-5-card-back">
+                            <p>Professional office cleaning for a healthy workspace.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="pro-5-card">
+                    <div class="pro-5-card-inner">
+                        <div class="pro-5-card-front">
+                            <h3>Bathroom Cleaning</h3>
+                        </div>
+                        <div class="pro-5-card-back">
+                            <p>Hygienic and sanitized bathroom cleaning services.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Task-6 -->
+    <h4>Mini Project 6 : Animated Loading Spinner </h4>
+    <div class="pro-6">
+
+        <section class="pro-6-loader-section">
+            <h2 class="pro-6-title">Loading Animations</h2>
+
+            <div class="pro-6-loaders">
+                <!-- Circle Spinner -->
+                <div class="pro-6-spinner-circle"></div>
+
+                <!-- Dots Loader -->
+                <div class="pro-6-spinner-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- Bars Loader -->
+                <div class="pro-6-spinner-bars">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+    </div>
+
+    <!-- Task-7 -->
+    <h4>Mini Project 7: Text Typing Animation</h4>
+    <div class="pro-7">
+        <section class="pro-7-hero">
+            <h1 class="pro-7-heading">
+                We Provide
+                <span class="pro-7-typing">Smart Cleaning Services</span>
+            </h1>
+        </section>
+
+
+    </div>
+
+    <!-- Task-8 -->
+    <h4>Mini Project 8: Shimmer Effect on Card</h4>
+    <div class="pro-8">
+        <section class="pro-8-shimmer-section">
+            <h2 class="pro-8-title">Loading Content</h2>
+
+            <div class="pro-8-card-wrapper">
+                <div class="pro-8-card">
+                    <div class="pro-8-img shimmer"></div>
+                    <div class="pro-8-line shimmer"></div>
+                    <div class="pro-8-line short shimmer"></div>
+                </div>
+
+                <div class="pro-8-card">
+                    <div class="pro-8-img shimmer"></div>
+                    <div class="pro-8-line shimmer"></div>
+                    <div class="pro-8-line short shimmer"></div>
+                </div>
+
+                <div class="pro-8-card">
+                    <div class="pro-8-img shimmer"></div>
+                    <div class="pro-8-line shimmer"></div>
+                    <div class="pro-8-line short shimmer"></div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+
+
+</body>
+
+</html>
